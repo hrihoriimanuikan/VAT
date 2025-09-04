@@ -2,7 +2,11 @@
 
 void setup() {
   Serial.begin(9600);
-  setAnalogPins("UNO");
+  // Выберите вашу плату: UNO, NANO, DUE, ESP32, MEGA
+  setAnalogPins("NANO");
+
+  // Установите разрешение АЦП в битах. Например, для 12-битного АЦП (для Arduino Due):
+  // setAdcResolution(12);
 }
 
 void loop() {

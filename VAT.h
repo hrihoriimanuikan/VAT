@@ -6,6 +6,7 @@
 // Глобальные переменные
 extern float referenceVoltage;
 extern float DivisionVoltage;
+extern float adcResolution;
 
 extern int numAnalogPins; // Теперь переменная изменяемая
 extern int virtualAnalogInputs[];
@@ -14,6 +15,7 @@ extern int AnalogInputs[];
 // Настройки
 void setReferenceVoltage(float referenceVoltage);
 void setDivisionVoltage(float divisionVoltage);
+void setAdcResolution(int bits);
 void setAnalogPins(const String& boardType); // Новая функция выбора платы
 void setAnalogPin(int pins);                 // Ручная установка числа пинов
 
